@@ -10,7 +10,7 @@
     "api",
     "backend"
   ],
-  "author": "rahul4019",
+  "author": "rishav256",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^2.4.3",

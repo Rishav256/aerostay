@@ -6,8 +6,9 @@ GitHub Actions CI/CD pipeline. Browse accommodations, manage listings,
 upload property photos, and make bookings — with JWT and Google OAuth 
 authentication.
 
-**Live Demo → [http://13.201.9.163.nip.io](http://13.201.9.163.nip.io)**
-**Live Demo → [https://aerostay-client.vercel.app](https://aerostay-client.vercel.app)**
+**Live Demo 1 → [http://13.201.9.163.nip.io](http://13.201.9.163.nip.io)**
+
+**Live Demo 2 → [https://aerostay-client.vercel.app](https://aerostay-client.vercel.app)**
 
 ---
 
